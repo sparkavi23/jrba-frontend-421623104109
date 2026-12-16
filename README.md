@@ -1,22 +1,58 @@
 # Thendral Organics – Task 2
 
-This folder contains a plain HTML, CSS and JavaScript implementation of JRBA Section 2, Task 2.
+This project is a simple and responsive organic products shopping website developed using HTML, CSS, and JavaScript for JRBA Section 2, Task 2.
 
-## Files
-- `data/products.json` – the 10 product records from the assessment.
-- `js/app.js` – fetches JSON, renders cards, handles search and category filters, shows loading/error/no-match states and formats INR prices.
-- `js/cart.js` – basic cart handler used by the Add to cart buttons.
-- `index.html` and `css/style.css` – runnable page shell with the required IDs.
+## Project Features
 
-## Run
-1. Open this folder in VS Code.
-2. Install/enable the Live Server extension.
-3. Right-click `index.html` and choose **Open with Live Server**.
-4. Test category buttons, search (`millet`, `MILLET`, `paneer`), and out-of-stock products.
-5. Do not open the HTML by double-clicking it; `fetch()` needs Live Server or a hosted site.
+- Displays 10 organic products.
+- Search products by name.
+- Filter products by category.
+- Displays product prices in Indian Rupees (INR).
+- Shows out-of-stock products.
+- Add products to cart.
+- Updates cart item count and total price.
+- Responsive design for mobile and desktop screens.
+- Loading, error, and no-products-found messages.
 
-## Before submitting
-- Copy the files into your GitHub repository, preserving folder names.
-- Test the page yourself in Chrome.
-- Record the required demo video (up to 2 minutes) showing search, every category, out-of-stock items, Add to cart and mobile width.
-- Upload the demo video to your Google Drive folder and submit the required links in your college Google Form.
+## Project Files
+
+All files are maintained in the root directory.
+
+- `index.html` – Main website structure.
+- `style.css` – Website styling and responsive design.
+- `app.js` – Product loading, search, category filtering, and rendering.
+- `cart.js` – Shopping cart functionality.
+- `products.json` – Product details and availability.
+
+## How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the Live Server extension.
+4. Right-click `index.html`.
+5. Select **Open with Live Server**.
+6. Test the search, category filters, product availability, and cart functionality.
+
+Note: Do not open the HTML file directly by double-clicking it because the Fetch API requires a local server.
+
+## Live Website
+
+https://sparkavi23.github.io/jrba-frontend-421623104109/
+
+## GitHub Repository
+
+https://github.com/sparkavi23/jrba-frontend-421623104109
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- JSON
+- GitHub Pages
+
+## Submission
+
+JRBA Section 2 – Task 2
+
+Developed by: Parkavi S.
