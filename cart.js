@@ -1,28 +1,68 @@
-// Simple cart support so the Task 2 Add to cart buttons work.
-// The six debugging requirements in Task 4 are a separate assessment task.
+
 "use strict";
+
 const cart = [];
 
+// Add product to cart
 function addToCart(product) {
-  const existing = cart.find((item) => item.id === product.id);
-  if (existing) {
-    existing.qty += 1;
-  } else {
-    cart.push({ id: product.id, name: product.name, price: product.price, qty: 1 });
-  }
-  renderCart();
+    const existingProduct = cart.find(
+        item => item.id === product.id
+    );
+
+    if (existingProduct) {
+        existingProduct.qty++;
+    } else {
+        cart.push({
+            id: product.id,
+            name: product.name,
+            price: product.price,
+            qty: 1
+        });
+    }
+
+    renderCart();
 }
+
+// Remove product from cart
 function removeFromCart(id) {
-  const index = cart.findIndex((item) => item.id === id);
-  if (index !== -1) cart.splice(index, 1);
-  renderCart();
+    const index = cart.findIndex(item => item.id === id);
+
+    if (index !== -1) {
+        cart.splice(index, 1);
+    }
+
+    renderCart();
 }
+
+// Calculate cart total
 function getCartTotal() {
-  return cart.reduce((total, item) => total + item.price * item.qty, 0);
+    return cart.reduce(
+        (total, item) => total + item.price * item.qty,
+        0
+    );
 }
+
+// Update cart display
 function renderCart() {
-  const countElement = document.getElementById("cart-count");
-  const totalElement = document.getElementById("cart-total");
-  if (countElement) countElement.textContent = cart.reduce((sum, item) => sum + item.qty, 0);
-  if (totalElement) totalElement.textContent = getCartTotal().toLocaleString("en-IN", { style: "currency", currency: "INR" });
+    const countElement = document.getElementById("cart-count");
+    const totalElement = document.getElementById("cart-total");
+
+    const totalItems = cart.reduce(
+        (sum, item) => sum + item.qty,
+        0
+    );
+
+    if (countElement) {
+        countElement.textContent = totalItems;
+    }
+
+    if (totalElement) {
+        totalElement.textContent = getCartTotal().toLocaleString(
+            "en-IN",
+            {
+                style: "currency",
+                currency: "INR"
+            }
+        );
+    }
 }
